@@ -1,7 +1,6 @@
 // ============================================================
-//  NodeMCU Telegram Alert Button
+//  QuickSOS - Telegram Alert System using ESP8266 NodeMCU
 //  Hardware: ESP8266 NodeMCU
-//  Fix: Uses HTTP POST + JSON body (more reliable than GET URL)
 // ============================================================
 
 #include <ESP8266WiFi.h>
@@ -9,9 +8,9 @@
 #include <WiFiClientSecure.h>
 
 // --- Credentials ---
-const char* SSID      = "734 netplus 2.4ghz";
-const char* PASSWORD  = "mahipal@123";
-const char* BOT_TOKEN = "8978834608:AAE4XS8of-0jLd7X-edD55RaZyD3IxMv_Lw"; // Paste your new token
+const char* SSID      = "Wifi-SSID";
+const char* PASSWORD  = "******************";
+const char* BOT_TOKEN = "*********************************************";
 const char* CHAT_ID   = "5774313448";
 
 // --- Pin Definitions ---

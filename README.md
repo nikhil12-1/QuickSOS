@@ -1,4 +1,4 @@
-# NodeMCU Telegram Alert Button
+# QuickSOS - NodeMCU Telegram Alert Button
 
 A simple ESP8266 NodeMCU sketch that sends a Telegram alert message when the built-in FLASH button is pressed.
 
