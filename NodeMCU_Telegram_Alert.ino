@@ -11,7 +11,7 @@
 const char* SSID      = "Wifi-SSID";
 const char* PASSWORD  = "******************";
 const char* BOT_TOKEN = "*********************************************";
-const char* CHAT_ID   = "5774313448";
+const char* CHAT_ID   = "Chat_ID";
 
 // --- Pin Definitions ---
 const int BUTTON_PIN = 0;           // GPIO0 — FLASH button (active LOW)
